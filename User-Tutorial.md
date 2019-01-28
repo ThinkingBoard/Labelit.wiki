@@ -5,4 +5,5 @@
 2. `python manage.py runserver`
 
 ### Add users via terminal
-1. `python manage.py createsuperuser`
+1. `python manage.py migrate`
+2. `python manage.py createsuperuser`
