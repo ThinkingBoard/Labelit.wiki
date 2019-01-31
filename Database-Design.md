@@ -3,7 +3,13 @@
 Currently using SQLite to prototype.
 
 ## Tables
-* Name: Labels   |   Column Names: User Id, Labels
-* Name: Records  |   Column Names: File name, User Id, Label, File Path
-* Name: Users
+### Name: Labels
+Column Names: User Id, Labels
+
+
+### Name: Records
+Column Names: File name, User Id, Label, File Path
+
+
+### Name: Users
 
